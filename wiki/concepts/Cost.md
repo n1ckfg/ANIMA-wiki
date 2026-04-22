@@ -1,0 +1,9 @@
+---
+title: "Cost"
+type: concept
+tags: []
+last_updated: 2026-04-21
+---
+
+## Overview
+[[Cost]] is a conceptual theme in the Digearth texts.

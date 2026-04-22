@@ -1,0 +1,293 @@
+# Wiki Index
+
+This file is maintained by the LLM. Updated on every ingest.
+
+## Overview
+- [Overview](overview.md) — living synthesis across all sources
+
+## Sources
+- [17_270](sources/17_270.md) — 17/disappears / disappears...
+- [Film Journal Notes](sources/1837.md) — and Collected Quotes on a Lamentable Predicament...
+- [Experience the Future Affecting the Past](sources/18May97.md) — **Experience the Future Affecting the Past** We don't need to...
+- [into the earth](sources/18_269.md) — A fragment from the Digearth collection....
+- [Tickle](sources/19Apr86.md) — **Tickle Me**...
+- [Resonant](sources/19Oct91.md) — **Resonant Holography**...
+- [19_268](sources/19_268.md) — 19/of our past.  / of our past....
+- [The Common Star of Unknowing](sources/1_286.md) — A fragment from the Digearth collection....
+- [[1 1 Digital Earth wants to make the widening cultural promises of](sources/1_813.md) — technology real by making visible the web that unites our diverse communities. 0 2](0_816.htm) <!-- ...
+- [2](sources/2.md) — The work arises out of the enquiry of self and questions of identity,...
+- [Soft](sources/20Apr90.md) — **Soft Works**...
+- [The](sources/21Mar87.md) — **The Fallacy of Facts**...
+- [The](sources/21Oct90.md) — **The Shadow is** [**Saturation**](06Mar87.htm) **.**...
+- [Leave](sources/21aOct90.md) — **Leave Time**...
+- [IF...THEN](sources/23Aug86.md) — **IF...THEN** IF ANYTHING IS POSSIBLE...
+- [Our](sources/23Dec89.md) — **Our Reason**...
+- [When Is](sources/23May91.md) — **When Is There Time?**...
+- [Wrestling](sources/27Apr95.md) — **Wrestling Perspective**...
+- [Touch](sources/27Aug93.md) — **Touch Time**...
+- [A](sources/27Mar87.md) — **A Wrinkle in Time**...
+- [Energy](sources/28Apr97.md) — **Energy for Life**...
+- [How to [Understand](16Aug86.htm) :](sources/28Jun86.md) — **How to** [**Understand**](16Aug86.htm) **:** **Create a model...
+- [A Knot](sources/28Mar87.md) — **A Knot of Dimension**...
+- [Energy](sources/28aApr97.md) — **Energy Matters**...
+- [About](sources/28dApr97.md) — **About Derivative Poetry**...
+- [Nothing](sources/29Jun87.md) — **Nothing Like**...
+- [Listen](sources/29aJun87.md) — **Listen** My Mind got...
+- [2A](sources/2A.md) — The greater focus of my inquiry into identity, displacement and memory has come from the place of...
+- [2_285](sources/2_285.md) — A fragment from the Digearth collection....
+- [2](sources/2_812.md) — expansively composed and framed within an aesthetics and philosophy of digital creativity, telecommu...
+- [Is a Connected](sources/32_255.md) — A fragment emphasizing connection.
+- [Purchase](sources/33_254.md) — A fragment about purchasing.
+- [How Much](sources/34_253.md) — A fragment asking about price.
+- [Do You Have](sources/35_252.md) — A fragment asking about having enough.
+- [To Pay](sources/36_251.md) — A fragment about paying.
+- [For a Soul](sources/37_250.md) — A fragment about the price of a soul.
+- [Ask the One](sources/38_249.md) — A fragment about asking someone who knows.
+- [Who Knows](sources/39_248.md) — A fragment about knowing.
+- [Between the Silence and the Listening](sources/3A.md) — A poem about a secret, resonating sound between silence and listening.
+- [Heart of Unknowing](sources/3_284.md) — A fragment about unknowing.
+- [Remembering The Future](sources/3_811.md) — A title fragment about remembering the future.
+- [Three Lovers](sources/3_lovers_823.md) — A prose poem about three lovers, lust, and the definition of formlessness.
+- [What is Not Given](sources/4.md) — A reflection on nomadic architecture and what is passed down by mothers.
+- [Ask Yourself](sources/40_247.md) — A fragment prompting self-reflection.
+- [After the Blindmen](sources/41_246.md) — A fragment about blindmen.
+- [Looked at the Elephant](sources/42_245.md) — A fragment about looking at an elephant.
+- [The Elephant](sources/43_244.md) — A fragment mentioning the elephant.
+- [Vanished](sources/44_243.md) — A fragment about vanishing.
+- [Tumbling Down](sources/47_240.md) — A fragment about tumbling down a hill.
+- [Approaching Death](sources/48_239.md) — A fragment about approaching death.
+- [Flies and Dust](sources/49_238.md) — A fragment about flies and dust.
+- [What Has Your Mother Given You](sources/4A.md) — A simple question about maternal heritage.
+- [Lost Saree and Feet](sources/4B.md) — A reflection on maternal mementos and physical inheritance.
+- [Tracing Cultural Memory](sources/4C.md) — An exploration of intersecting identities and languages.
+- [Soles of the Mothers Feet](sources/4D.md) — A reflection on the cultural importance of feet, especially mothers' feet.
+- [Improbable Thatness](sources/4_283.md) — A fragment about the incomprehensible fact.
+- [Digital Earth](sources/4_810.md) — A description of Digital Earth as a response to community connectivity.
+- [Musical Tones and Colours](sources/5.md) — A table matching animal cries to musical tones and colours.
+- [Holding Up](sources/50_237.md) — A fragment about holding up.
+- [Drug of Our Loss](sources/51_236.md) — A fragment about loss.
+- [17_270](sources/17_270.md) — 17/disappears / disappears...
+- [Film Journal Notes](sources/1837.md) — and Collected Quotes on a Lamentable Predicament...
+- [Experience the Future Affecting the Past](sources/18May97.md) — **Experience the Future Affecting the Past** We don't need to...
+- [into the earth](sources/18_269.md) — A fragment from the Digearth collection....
+- [Tickle](sources/19Apr86.md) — **Tickle Me**...
+- [Resonant](sources/19Oct91.md) — **Resonant Holography**...
+- [19_268](sources/19_268.md) — 19/of our past.  / of our past....
+- [The Common Star of Unknowing](sources/1_286.md) — A fragment from the Digearth collection....
+- [[1 1 Digital Earth wants to make the widening cultural promises of](sources/1_813.md) — technology real by making visible the web that unites our diverse communities. 0 2](0_816.htm) <!-- ...
+- [2](sources/2.md) — The work arises out of the enquiry of self and questions of identity,...
+- [Soft](sources/20Apr90.md) — **Soft Works**...
+- [The](sources/21Mar87.md) — **The Fallacy of Facts**...
+- [The](sources/21Oct90.md) — **The Shadow is** [**Saturation**](06Mar87.htm) **.**...
+- [Leave](sources/21aOct90.md) — **Leave Time**...
+- [IF...THEN](sources/23Aug86.md) — **IF...THEN** IF ANYTHING IS POSSIBLE...
+- [Our](sources/23Dec89.md) — **Our Reason**...
+- [When Is](sources/23May91.md) — **When Is There Time?**...
+- [Wrestling](sources/27Apr95.md) — **Wrestling Perspective**...
+- [Touch](sources/27Aug93.md) — **Touch Time**...
+- [A](sources/27Mar87.md) — **A Wrinkle in Time**...
+- [Energy](sources/28Apr97.md) — **Energy for Life**...
+- [How to [Understand](16Aug86.htm) :](sources/28Jun86.md) — **How to** [**Understand**](16Aug86.htm) **:** **Create a model...
+- [A Knot](sources/28Mar87.md) — **A Knot of Dimension**...
+- [Energy](sources/28aApr97.md) — **Energy Matters**...
+- [About](sources/28dApr97.md) — **About Derivative Poetry**...
+- [Nothing](sources/29Jun87.md) — **Nothing Like**...
+- [Listen](sources/29aJun87.md) — **Listen** My Mind got...
+- [2A](sources/2A.md) — The greater focus of my inquiry into identity, displacement and memory has come from the place of...
+- [2_285](sources/2_285.md) — A fragment from the Digearth collection....
+- [2](sources/2_812.md) — expansively composed and framed within an aesthetics and philosophy of digital creativity, telecommu...
+- [Yin - Yang](sources/03dec91.md) — A short poem reflecting on the relationship between body, mind, and spirit.
+- [The Real Image](sources/04aug91.md) — A brief statement on how Truth links the Imaginary and Reality.
+- [E=mc2](sources/04jul92.md) — Reflections on Einstein's equation, suggesting the speed of light is a ratio between energy and mass.
+- [Now Please](sources/05nov87.md) — A poem defining pleasure as a transporter to 'Nowness'.
+- [Shadows of Dimension](sources/06mar87.md) — Speculation on higher and lower dimensions, comparing them to shadows.
+- [Actual Reality and Models](sources/07apr90.md) — A definition of actual reality through the lens of models and perceptions.
+- [Time Cometh](sources/08jun91.md) — A poetic reflection on humor as an axis shifting from timelessness to time.
+- [The End of 'End'](sources/08nov91.md) — A long poem exploring the concepts of 'End', 'Thought', and 'Time'.
+- [Metaphors](sources/08sep88.md) — A quote from Sting emphasizing the necessity of metaphors for art.
+- [The Common Star of Unknowing](sources/1-286.md) — A single line fragment referring to 'The Common Star of Unknowing'.
+- [Digital Earth](sources/1-813.md) — A statement on Digital Earth's goal to unite diverse communities through technology.
+- [Nomadic Architecture](sources/1.md) — Notes defining Nomadic Architecture as the total way a culture uses time and space.
+- [Cupped in the hands](sources/10-277.md) — A single line fragment: 'Cupped in the hands'.
+- [Not Really Now](sources/10mar90.md) — A short reflection on the coexistence of all realities when the question of 'now' is omitted.
+- [I Love Us](sources/10oct91.md) — A poem about transcending time through love and returning to the body.
+- [The mirror of the future](sources/11-276.md) — A single line fragment: 'the mirror of the future'.
+- [Detecting our Spirit](sources/11aoct91.md) — Notes on detecting the spirit and distinguishing it from the Id.
+- [Mind and Metaphor](sources/11oct91.md) — Thoughts on metaphor as interpolation and its role in dreams.
+- [Magnifies](sources/12-275.md) — A single word fragment: 'magnifies'.
+- [Shared Reality](sources/12oct89.md) — A poem defining reality as a shared experience of being together.
+- [Leaving Mass](sources/12sep92.md) — A lengthy speculation combining physics (E=mc2) and spirituality, suggesting the spiritual dimension involves acceleration away from mass.
+- [The design](sources/13-274.md) — A short fragment: 'the design'.
+- [Reality is...](sources/13aug86.md) — Definitions of reality and human nature involving perception and modeling.
+- [The Concept of Pre-Thoughts](sources/13dec91.md) — An exploration of the idea that thoughts are fully formed prior to their conscious recognition.
+- [Of our palms](sources/14-273.md) — A short fragment: 'of our palms'.
+- [Time and Black Holes](sources/14apr97.md) — Reflections on Stephen Hawking's concepts of black holes and the passage of time.
+- [Dripping out of our control](sources/15-272.md) — A short fragment about loss of control.
+- [Between our fingers](sources/16-271.md) — A short fragment: 'between our fingers'.
+- [Understanding](sources/16aug86.md) — A definition of understanding in relation to models of reality.
+- [Disappears](sources/17-270.md) — A short fragment: 'disappears'.
+- [Doing Time](sources/0.md) — A brief opening question about doing [[Time]].
+- [No Hurry](sources/00.md) — An instruction to settle into [[Space]] and take [[Time]].
+- [Find Some Space](sources/000.md) — Encourages finding [[Space]] anywhere to do more.
+- [Consumers Rule](sources/0000.md) — A sarcastic take on the workers paradise replaced by [[Consumption]].
+- [Utopia Made For Us](sources/00000.md) — References historical figures who shaped the current [[Utopia]].
+- [Generation X](sources/000000.md) — A rejection of past rules in favor of logic and [[Generation X]].
+- [Image is Nothing](sources/0000000.md) — A critique of [[Image]], referencing [[Sunset Boulevard]].
+- [Opiate of the Consumer](sources/00000000.md) — A play on Marx's opiate quote, applied to modern [[Consumption]].
+- [Opiate of the Consumer (Alt)](sources/00000000x.md) — Alternative format emphasizing [[Consumption]].
+- [Image is Nothing (Alt)](sources/0000000x.md) — Alternative format focusing on [[Image]].
+- [Don't Like Words](sources/001.md) — A defense of text over virtualized [[Revolution]].
+- [Talk to the Editors](sources/0010-end.md) — A meta-commentary on the digital [[Web]] space as a transit stop.
+- [No Fun Buttons](sources/001a.md) — A rejection of flashy [[Web Design]] and shockwave animations.
+- [Web-Masters Studying You](sources/001aa.md) — A warning about [[Surveillance]] by webmasters while rushing through the [[Web]].
+- [No Time to Do Time](sources/001b.md) — A critique of internet cruising and upgrading to kill [[Time]].
+- [Lifeware and After-life](sources/001bb.md) — A reflection on free [[Software]] and the distraction of plugins.
+- [Old Man Groans](sources/002.md) — A prompt forcing the user to scroll to understand [[Revolution]].
+- [Who Needs Humans](sources/002b.md) — A technological divide based on browser choice between [[Macworld]] and others.
+- [Time Going Soft](sources/003.md) — A metaphysical statement about [[Time]] beyond physical [[Space]].
+- [Coded by Hand](sources/004.md) — An acknowledgment of the invisible manual [[Labor]] behind [[Coding]] digital spaces.
+- [Ghosts of Revolutions](sources/005.md) — A reflection on expired definitions of [[Revolution]].
+- [Power Brokers](sources/006.md) — A critique of entrenched [[Power]] brokers in corporations and [[Academia]].
+- [Academics Making Money](sources/007.md) — A critique of [[Academia]] monetizing the [[Time]] of others.
+- [A Graphics Fix](sources/008.md) — A cynical view of [[Art]] as a mere 'graphics fix' to kill [[Time]].
+- [Hollywood of Middle Ages](sources/009.md) — A dystopian view of the approaching year 2000, driven by [[Fear]] and [[Hollywood]].
+- [When Things Collapse](sources/009b.md) — A speculative question about what happens during a technological [[Collapse]].
+- [Expansion of Now](sources/01Nov92.md) — A philosophical definition of [[Time]] and the [[Now]].
+- [Empty 02816](sources/02816.md) — An empty file.
+- [Metaphor of Spiritual Reality](sources/02Apr90.md) — A reflection on [[Life]] and [[Spirituality]].
+- [Non-Model Communication](sources/02May90.md) — A theoretical text about non-model [[Communication]] and [[Emotion]].
+- [A Slice of Life in My Virtual Community](sources/howard-rheingold-virtual-community.md) — Essay by Howard Rheingold
+- [About Hank Bull](sources/about-hank.md) — Biography of Hank Bull
+- [About Judy Malloy](sources/about-judy.md) — Biography of Judy Malloy
+- [About Oliver Hockenhull](sources/about-oliver.md) — Biography of Oliver Hockenhull
+- [About Paul Virilio](sources/bio-virilio.md) — Biography of Paul Virilio
+- [About Site](sources/about-site.md) — Background on the ANIMA project
+- [All Watched Over by Machines of Loving Grace](sources/machinesoflovinggrace.md) — The text of the famous 1967 poem by Richard Brautigan
+- [ANIMA FastHome](sources/anima-home-f.md) — Alternative navigation hub for ANIMA
+- [ANIMA Home](sources/anima-home.md) — Homepage of the ANIMA network
+- [ANIMA Index](sources/anima-index.md) — Navigational directory and index page for the ANIMA network
+- [ANIMA Welcome](sources/anima-welcome.md) — Welcome message for the ANIMA network
+- [ArtWorld Home](sources/artworld-home.md) — Homepage for ArtWorld
+- [ArtWorld Online Links](sources/artworld-online.md) — Directory of online art links hosted within ArtWorld
+- [ATLAS Home](sources/atlas-home.md) — Homepage for ATLAS
+- [ATLAS Information Maps](sources/nodemap.md) — Graphic guide to resources within ATLAS
+- [B.C. Arts Information Consortium](sources/bc-consortium.md) — Arts info consortium
+- [Body Invaders: Panic Sex in America](sources/panicbodies.md) — Excerpt by Arthur Kroker
+- [Canadian Virtual Worlds Society](sources/cvws.md) — CVWS information
+- [Catalogue](sources/catalogue-home.md) — ANIMA Catalogue
+- [Communitas](sources/communitas-home.md) — Communitas Home
+- [Connections : Special Events](sources/connections-home.md) — Special Events
+- [Copyright Information](sources/copyright.md) — Copyright and IdeaRights
+- [Design Week 94](sources/designweek.md) — Event announcement
+- [EUROPROBE 1](sources/europrobe.md) — European Media/Art Research Exchange
+- [Findex - The Fast Find Index](sources/findex.md) — Index of the ANIMA web node
+- [Fine Art Digitized Groups FAQ](sources/fineartgroupsfaq.md) — FAQ for UseNet art groups
+- [Hypertext Fiction and the Literary Artist](sources/hflahome.md) — Overview of hypertext fiction
+- [Imag(in)ing Networks](sources/netwrk.md) — Interpretations of the network via telematic art
+- [Infomy.internet.* New Years Eve Celebration](sources/infomy.md) — Event announcement for 1994/1995
+- [Infomy. undernet.*](sources/undernet.md) — Event announcement for telecommunications testing
+- [Infomy.internet.* New Years Eve Celebration (Image Gallery)](sources/raveartimages.md) — Promotional announcement
+- [Information Garden](sources/informationgarden.md) — Navigational node linking to literary works
+- [Making Art Online](sources/makingart.md) — Collaboratively written paper on telecommunications art
+- [Mediabase](sources/mediabasediscussiondoc.md) — Proposal for database-structured media art works
+- [NEXUS: Network Projects by Artists](sources/nexushome.md) — Homepage for the NEXUS section
+- [Persona : Voice/Vision](sources/persona-home.md) — Community discussion hub
+- [Postmodern Time](sources/tribe-postmoderntime.md) — Essay by Mark Tribe examining postmodernism and time
+- [Spectrum](sources/spectrum-home.md) — Index for online arts and media publications
+- [SPHERE: Journal for Cultural Theory and Criticism](sources/sphere-home.md) — Journal placeholder
+- [Synarchy = GroupWare](sources/synarchy.md) — Concept of synthetic anarchy
+- [Syntactical And Aesthetic Answers To Information Access Problems](sources/syntacticaltools.md) — Essay on montage theory in hypermedia
+- [System Help](sources/system-help.md) — Operational and design principles
+- [Techne: Interface, Immersion and Interactivity Research](sources/techne-home.md) — Forum for experimental research in interface and information design
+- [The CyberCube Project](sources/cybercube.md) — CyberCube interface prototype
+- [The WebWeavers: Who We Are](sources/webweavers.md) — Directory of the WebWeavers group
+- [Towards A Furious Philosophy Of The Discrete](sources/one.md) — Essay on applied aesthetics
+- [Towards A Furious Philosophy Of The Discrete: 1. The mnemonic](sources/yeshello-1.md) — Reflections on memory
+- [Towards A Furious Philosophy Of The Discrete: A Gravity Of The Most Grave Sort](sources/grave.md) — Essay
+- [Towards A Furious Philosophy Of The Discrete: According To The Vice-Chancellor of Cambridge University](sources/wrong.md) — Vignette on early historical calculations of time
+- [Towards A Furious Philosophy Of The Discrete: An Eternalist](sources/mouseofpleasure.md) — Philosophical fragment
+- [Towards A Furious Philosophy Of The Discrete: Brilliant Innovation](sources/innovation.md) — Reflection on innovation
+- [Towards A Furious Philosophy Of The Discrete: Fantastic Utopian Sex Technology](sources/fantasticutopiansex.md) — Essay
+- [Towards A Furious Philosophy Of The Discrete: Fear](sources/technicalimperative.md) — Explores paranoia and the technological imperative
+- [Towards A Furious Philosophy Of The Discrete: From Tijuana to Matamoros](sources/chiapas.md) — Essay on Chiapas
+- [Towards A Furious Philosophy Of The Discrete: Hypocrites](sources/definitelytime.md) — Essay
+- [Towards A Furious Philosophy Of The Discrete: I am dreaming](sources/iamdreaming.md) — Philosophical fragment
+- [Towards A Furious Philosophy Of The Discrete: Ideal World](sources/idealworldfire.md) — Essay exploring Neoplatonism
+- [Towards A Furious Philosophy Of The Discrete: Impressions and Wish-Fulfillments](sources/wish.md) — Explores the origins of printing
+- [Towards A Furious Philosophy Of The Discrete: Information Fascism](sources/screamandshout.md) — Critique of AI consciousness
+- [Towards A Furious Philosophy Of The Discrete: Onto the Ground](sources/ontotheground.md) — Critique of progress
+- [Towards A Furious Philosophy Of The Discrete: Power](sources/splitbrain.md) — Essay on evolution and brain deduplication
+- [Towards A Furious Philosophy Of The Discrete: Progress](sources/progress.md) — Essay on the angel of history
+- [Towards A Furious Philosophy Of The Discrete: Red Dust](sources/reddust.md) — Aesthetic reflections
+- [Towards A Furious Philosophy Of The Discrete: Repetition](sources/repetition.md) — Philosophical fragment on displacement
+- [Towards A Furious Philosophy Of The Discrete: The Black Square](sources/blacksquare.md) — Essay on Black Square
+- [Towards A Furious Philosophy Of The Discrete: The Culture Of War](sources/war.md) — Critique of the technological drive of war
+- [Towards A Furious Philosophy Of The Discrete: The Limit of Meaning](sources/limit.md) — Short text exploring noise and information
+- [Towards A Furious Philosophy Of The Discrete: WATER](sources/water.md) — A short philosophical fragment on memory
+- [Towards A Furious Philosophy Of The Discrete: Wetware Aware](sources/connectionists.md) — Essay on connectionists
+- [Vancouver Cyberspace Association](sources/vca.md) — Information on the VCA organization
+- [VIRTUALITY](sources/virtuality-home.md) — Resources on virtual reality and cyberspace
+- [Western Front Cover Art (Jan 94)](sources/wf-jan94.md) — Cover art credit
+- [Western Front Cover Art (Spring 94)](sources/wf-spring94.md) — Cover art credit
+- [What's New](sources/whatsnew.md) — Chronology of additions to the ANIMA node
+
+## Entities
+- [[AldousHuxley]]
+- [[AlfEdgar]]
+- [[ANIMA]]
+- [[AnnaCouey]]
+- [[AnthonyWilden]]
+- [[ArtWorld]]
+- [[ArthurKoestler]]
+- [[ArthurKroker]]
+- [[ATLAS]]
+- [[BenjaminWatson]]
+- [[CharlesNeedham]]
+- [[ChickRice]]
+- [[Ctheory]]
+- [[DerekDowden]]
+- [[EricMetcalfe]]
+- [[GregoryBateson]]
+- [[HankBull]]
+- [[HowardRheingold]]
+- [[JamesGlick]]
+- [[JamesUrsher]]
+- [[JeffBerryman]]
+- [[JimClarage]]
+- [[JohnLightfoot]]
+- [[JudyMalloy]]
+- [[KasimirMalevich]]
+- [[KateCraig]]
+- [[MarkTribe]]
+- [[MarvinMinsky]]
+- [[NorbertWiener]]
+- [[OliverHockenhull]]
+- [[PaulHeckel]]
+- [[PaulineOliveros]]
+- [[PaulVirilio]]
+- [[RichardBrautigan]]
+- [[TsaoHsuehChin]]
+- [[VancouverCyberspaceAssociation]]
+- [[WalterBenjamin]]
+- [[WebWeavers]]
+- [[WesternFront]]
+- [[WestonTriemstra]]
+
+## Concepts
+- [[ArtificialIntelligence]]
+- [[Cybernetics]]
+- [[Evolution]]
+- [[History]]
+- [[Hypermedia]]
+- [[IdeaRights]]
+- [[InformationTheory]]
+- [[Language]]
+- [[Mediabase]]
+- [[Neoplatonism]]
+- [[Postmodernism]]
+- [[Psychology]]
+- [[Schizophrenia]]
+- [[TelematicArt]]
+- [[VirtualCommunities]]
+
+## Syntheses

@@ -1,0 +1,1558 @@
+{
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/overview.md": {
+    "hash": "90e4f12ce88eac1f466342fab1f84530cf392b70e8244e9087b97f40ea60d934",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Language.md": {
+    "hash": "cb8b160dc1f9827aa0b0f3fb451011e37dde1f1784edf578b4ff945e45b74a23",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Disappearance.md": {
+    "hash": "2ee40d09ce42191cd7f8fb2e8bfce7faa804e7e09d6ba1a6a3d1b46356b4951c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Heritage.md": {
+    "hash": "cf24f92ba576d64b6ab520fd02e2509ef22f4ec86d85d69bcb13d1eca0f7d386",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Communication.md": {
+    "hash": "4be1f799467cde861d011400610e1ec63d411cf32e7b0434c7166b13c4a7551e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Metaphor.md": {
+    "hash": "e7612704d4a8a9cf1d947f5b5340087773f2ac0add9408adea758a82382ae099",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Art.md": {
+    "hash": "639473cb7a1f12d3dc12055f7993290680685909ab4ec426342f08b42a259e1d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Thought.md": {
+    "hash": "847a58276d7dd1cef331c9b2249e3240aa248cfd7a4bc2642e8fca29cda7dc5d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Yin.md": {
+    "hash": "b8c36e18c38ee02b1226f726ddc0dfe2e5db579499d28bbf632cdd361a0e16c7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Labor.md": {
+    "hash": "39951329f6e6eb79997eb052f8b6c13e3a67c3b70ce0841a7bd542e3b39df8ba",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Utopia.md": {
+    "hash": "bd171bede8fc35425271d116939143c22e37684e6e73744fd4a4df64243eaffb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Hypermedia.md": {
+    "hash": "4b30d1f747fe5d39bbef23b32385247bd8b43149d9e0b6376d1f554e95f8ad5c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Architecture.md": {
+    "hash": "9f2145240af36f585b8f521466dc362b23b9309dd837114e8a3258e256b93ada",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Humor.md": {
+    "hash": "3681dc83fa36dac82f5838239986b0bf0337c18ae0c518d86b5e1e8584c9e150",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Loss.md": {
+    "hash": "f3df80185a859a6e0f10a05be6ca90f94612c0f3486f820b357345c3c7b02ecb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Shadows.md": {
+    "hash": "218cdfc1f39f155082508607fd4ace06c2dec6cc2b270af60e2a2fc28c6f8411",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Connection.md": {
+    "hash": "87d4e4001a713abcd060d629712d96949de3d1c334104bbd0aa4e31502e9d8af",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/NomadicArchitecture.md": {
+    "hash": "35f3edd76b4dd1e9e73b13810351918953cffa7be0eda7cc91a45d66879e8ef0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Spirituality.md": {
+    "hash": "e1deff615cc1d6f76f802d4d524e476a9619e904119784004273bf4bc495e1c0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Energy.md": {
+    "hash": "71bd68d7b17b0f57a48ca32d86b4a0bb8ff55416c70db28b7966f9c3e3c2463e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Imaginary.md": {
+    "hash": "5be0d4522cb8b58578aba55f77ac241aff636ced982ea62a8910034566c971aa",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Music.md": {
+    "hash": "47177f41e545ff4dde1366d258740a9e29aa49a348c7e5c3623cafdbd1696121",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Life.md": {
+    "hash": "aac874d390e7ac9ddbb69d910e3ccd973284260be6788d47f08ba0bd1eb6233f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Community.md": {
+    "hash": "ad50b7855affdf767a1539b837f9a8123751a11db775f6f33a7de7a2a0d78a43",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Reality.md": {
+    "hash": "5efb1d61cd5cfcdd787f54aa787b1af92dab76412f35cc6aa17903c16a236cb5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Truth.md": {
+    "hash": "ff7c946445e01c92316ab94e6a6ff10b186c61e7b1d5f3cbea8cca116e00fc28",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Lust.md": {
+    "hash": "2a3518ee56f990cfd9995f6f64931e3dad3a686f386150a0514fa455a39c9c4c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Consumption.md": {
+    "hash": "dde182dc49aea0ab2077ef9bb615cc911c4c0795eb87e64f68ac56ea14decc01",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Power.md": {
+    "hash": "ade5a6e22941782ab04f68fa2865d45aa06ca6a54d76e6c3ed07265a01c3e0cb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Feet.md": {
+    "hash": "46ce7d532709eb8fa0bdc07e5ce45ffa3328fabb68ec91df80172207e204d6f2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Yang.md": {
+    "hash": "81be2c97314ef3d819bdd29ce4fa56fea03064e33748d8dda900404f49bdd348",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Image.md": {
+    "hash": "183682a7367474b5c60244f41d438c647e9f2cccf9ec3a90bdddc74e45057645",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Love.md": {
+    "hash": "a5a3091dc11a7387ea77432253856865e7c1028c2075c358dc27a805a725d45a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Knowledge.md": {
+    "hash": "fed43830d5a5dd10490bdf66ca7517d6ddcb1c4de63d88fee7086abf39701991",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Identity.md": {
+    "hash": "543ff70d3e5129ada0b35084d21bf83c50b78753799f9fd4fa2e137206f07e69",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Colour.md": {
+    "hash": "d9b5709507ea763d10672df2efcfde91d0124ebd095e160033d500d5cbfad5ad",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Feeling.md": {
+    "hash": "a2e47a54bc6ecfbe397ad694cf3ac81419218459d5ecdda5481ac0952ee1cf34",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Technology.md": {
+    "hash": "5d1809e227d97c930676afe9887f66fd7aad51b61e1acbbe577928278e0b3f1b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/History.md": {
+    "hash": "aee13ccdbe85d1951f961fc8d5a08d863ea62a75545c231460f4f797121cc69f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Cybernetics.md": {
+    "hash": "b65f6d086e5bbd6561e0afe717a9a62a29f191f0dd51c2f01e9a4b0d80abe167",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Hollywood.md": {
+    "hash": "1370de9cd4e0620cba95172baae34256c711fcd320e2c8fd292498f89b3d771a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Elephant.md": {
+    "hash": "994a8ef1a7e56b36d11c64a68653f5b70ffaf223b119e3e3b934c3b21bc614be",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Software.md": {
+    "hash": "e7b6b984e436aae8d579d3b95f93d4d230903bbac0f9028a7a8e22c59d56a4a3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Perception.md": {
+    "hash": "20fcbc4bf28ab487e672b9a58bb8f34d34415df5e586ba79d49d80d85627395f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/IdeaRights.md": {
+    "hash": "a5aad9a1281cc8c4be8c30883ae5fd10c011c3aacffe208b024c284aaa8fa082",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Cost.md": {
+    "hash": "f48187b543bb9fd9208c3afe27471349c2a9764e0cb077cbc0975a973b0f94bf",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Emotion.md": {
+    "hash": "63dc41214a1dee4a86b185b256e18a0739ecb2fed9a859cef8e5410ed1be19f6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Space.md": {
+    "hash": "caaf6a698c3da8c350bc363fb710ed6aac57b97cf6e2e373ccc55bb2205f05ed",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Schizophrenia.md": {
+    "hash": "31d2faff4d35fc3b937f362402c097bf565ba1ff5afd88bde61360505f0521ab",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Culture.md": {
+    "hash": "176e0f34961af9d60f23bd290a556d55f644fec4fc88311267c5ee9edf726854",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Future.md": {
+    "hash": "d53e23b3f902ab9c4444a9abe0172358d1a9a82f52ee644ff8938edd9287ea9e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/ActualReality.md": {
+    "hash": "a5e9cd2df5ad7208677bcede93b8df41ee36e306f3d3e1e32ed7edd6a893f51c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Chronotope.md": {
+    "hash": "e4e5a9fcdf815e63d8f1e8f74241e0a6ccf3da6f2d63f9773503ef64aca4ed0b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Unknowing.md": {
+    "hash": "fb6bce0fade3be8ceae5ffc4f3110765bcb3c60a6d155287e2bffc03107506b5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/RationalMind.md": {
+    "hash": "c38fb5af4238976c6f59e4470380f4dcdf66a06794402cfe1877c4d57629ca3e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Postmodernism.md": {
+    "hash": "e05d079f9fc0cb826b19e5b5fb25a8e78e45481f475c82376344443fb0a82ca1",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Id.md": {
+    "hash": "41b52128f66f41ca318a77b308fa5acf6e859a1a68bf3c5b8f63d7cbaa508be6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Transcendence.md": {
+    "hash": "16ea71b679b344ca7e28c906a7602416e51ccc87d7c7cccf41f38a34019b9224",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Body.md": {
+    "hash": "62379cff79a326c662358a570d771231ea1267d20a22ca47ffe06102dd38c10c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Neoplatonism.md": {
+    "hash": "7d64b09d341830c53f57b9c476d851ffd0dee0eb7e4e1c233ae18cbfc678743f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Support.md": {
+    "hash": "fa6f558884d041737cf0f328f56ec999f2b6ae8c3005a500d3a1c3a1b0ae8c20",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Palms.md": {
+    "hash": "e76f5e3139ba684440a0cb02a0c3fc5a9b9673ac72085269e33ffd47649d0f48",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Hands.md": {
+    "hash": "d379af352bdedf35bf95b6b6ccb7eacacf354faebf2543a3903a184f9e748da1",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Formlessness.md": {
+    "hash": "9482ebbca1f627f2bd1a305d81a2e7f0a0ad0cad6e2a083c798815f648cb31b3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/BlackHoles.md": {
+    "hash": "306fcffed2a6093aae3756595f1307380bc15c92ed71d2e117b6de813a997540",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/DigitalEarth.md": {
+    "hash": "1c12d0abbd3d33853d950bf192fbb17bae68c75826bff5e6becc93b9e34763de",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Spirit.md": {
+    "hash": "2dfdfaf03b680dfe6ebd3710060b2dd6ba8fc94848f15a9aac4c88276f889353",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Mirror.md": {
+    "hash": "b24b3d4e99c9dea93b77c911cef8c10702a02c510e05b9b609eb392f045641c6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Revolution.md": {
+    "hash": "977fc8d02e4d95e220496ee4a4fc8b28286b9fb770f8ee76aa8746f475f84950",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Coding.md": {
+    "hash": "80df8184347576bbd2237860982285db0a212d8bf7b4691da20a0203c5dd418b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/SpeedofLight.md": {
+    "hash": "f293c9a345a649c5a3ce2880b8b0d3b340c6555c112eedf533ee688a0ded6401",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Dimensions.md": {
+    "hash": "665b876b6b958ac8367de8355f8d5233d334284c96f41b65dbdeb8c9ad177588",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Death.md": {
+    "hash": "25fada870c5a96cbfa53c51ab358369a06cbfba03c0d86935ec5d9f8f6708f4e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Memory.md": {
+    "hash": "af8cf5dbc5ad2cdcd73195d543397ab3827da64ab6a33245a491275e873fb1bb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Mediabase.md": {
+    "hash": "60f4526a84cc15f3d055ec37e5dbae20efaa910e220035bccf3d72a36c33e72e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Mind.md": {
+    "hash": "b4ba99381f35b9f8f30ac1a80ad45598fe5c0ddd630d1de97d7ebe2c5523ccd6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Understanding.md": {
+    "hash": "40e165cb21fd1cc1dc465a87e247de662d5c634b0e0a188654431f7dd5192e4c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Models.md": {
+    "hash": "6e385775a2b9dd04f62b23a1cd9bcf6464e68f3811cd6896bbc64d75ac709083",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Sound.md": {
+    "hash": "0a6582e911f3cc2a4b4c61ea81d0b384461e1c5830cb6f1a4ab45b7d8bc6faf0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Time.md": {
+    "hash": "f6758dddc8c8ce1001daa195794672ca027d36b93bc6c51a3b37fb48aac353c9",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Desire.md": {
+    "hash": "e58853a3702f451638114aafb555cbf4317cfa9964ab4876690743907cf817d7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/VirtualCommunities.md": {
+    "hash": "290f1b24c15f5e34b8d305390e2d8e3e6c85937a885bca45c5af427c277c9608",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Timelessness.md": {
+    "hash": "d5ccc9d0515b30bc2d247ca31451abb92ab2b1112104924bb9a688a50e0fa8bb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Surveillance.md": {
+    "hash": "989744e8b707d430536b86b428149177ded05e5290d285dff19de243f8abc696",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Mass.md": {
+    "hash": "d967b3d18af5b12142a57a93b1adaf58fe07c3b1c3404656bdf6b7435cb9c801",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Fingers.md": {
+    "hash": "b04ca24ea062716492b08ddfe3b5f9ce7f6498060551e31fa3e75cb09ca9b0d6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Nowness.md": {
+    "hash": "bbe153008e12df74dd97ea0a056aafdb01e5af541e6691fceaffc8842ba04407",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Silence.md": {
+    "hash": "b8defd5abc13d96a2c5de898b849fa73cfe27979dc37b55591cda2c847de1880",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Web.md": {
+    "hash": "b10a0c43d401544f69f18f81063842af6201ada5de070a50f24e632d4241586b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Connectivity.md": {
+    "hash": "5559f8fc0e3a94b3ac5561191f1b660c04a00c02a1cb8e10c11780da9056e184",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Dreams.md": {
+    "hash": "2d416006bd3196f95edb5ff6a940e7f4054847a7895f84c044cb36011538f0a4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/TelematicArt.md": {
+    "hash": "95fc3021fffdabd7fd380d5fb840a1e8bffb71ff28825b5901b5ec36ff92fca8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Fear.md": {
+    "hash": "f31c23926d6feff925f3a9e039f1f95e9a5a4b0f3e481fb0e81035b79652dd2d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Commerce.md": {
+    "hash": "5f3046bc4580b8d6b1ed21842532a41b5f57bf7ba29a079d7ec521cb4d8c88e7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Attention.md": {
+    "hash": "f9e60f09c8db6ea3534d6ce4dfacd7e7fd1df11037af5e04d1f860f6c802dbbc",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Growth.md": {
+    "hash": "42b419219f3fd317af1716e1fba27b3e3c01925c5c8cdb41f417a42ae7793bf1",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Soul.md": {
+    "hash": "d001a755fe81af38ef0931718d27b6eae6af91079aaff31283a39d33a897510f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Now.md": {
+    "hash": "a823cbe5251d72f6b656d8f75a7ce361568f816964d7e6fd35683dc7c27eea83",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Design.md": {
+    "hash": "370bc0140b22b4ff35eea1b2f695c2e8242130c337456f957c5e332abf757399",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Collapse.md": {
+    "hash": "61929b6689b7882dc51362c4b9a66bc7c455d232a752ab14c97a7549e4af0c6c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Experience.md": {
+    "hash": "074827f60f7ad3e50bc11d35076aafece0b3fe79c54ba34fed579df5842d4ccf",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Pre-Thought.md": {
+    "hash": "60757d04db2872be33348b9a2ec180c9cedac565e62f487276dbb4041c53dad4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/End.md": {
+    "hash": "13f18c99a7b248db2a70c92f78ef0fc5d389d8230ae89978ef968fbd15547698",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Mother.md": {
+    "hash": "b5bea0a3fdbe5ca6f6001748d97a0f184a0f064684ca495ce12af6578955a4f8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Philosophy.md": {
+    "hash": "95deed1ab7f80579d72693cc3cb5498674a0397db40d8a524267ef95984f6dbb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Academia.md": {
+    "hash": "b13365e1deff9a1e2fe748d9649717c9b37e45f8b3899718181a74a8f409989d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Psychology.md": {
+    "hash": "e0d836b8817a656d9b9f5965ebda5b224b92ca7820659643956e34eec6646b23",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/ArtificialIntelligence.md": {
+    "hash": "e8d8232a8cd5501608bfddfbc97ec8d221d56ad29bda2aa4faa5b2d013d287ad",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Purchase.md": {
+    "hash": "b7c3fd2175d8f855b8356a95ebccf8d8f67d0e614b078d8f4cc75624d2379559",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/EventHorizon.md": {
+    "hash": "30a82183fbf4f66b3713a4b6fc90f35fe947e41a14f27f1b2479f838a6ccddf8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Consciousness.md": {
+    "hash": "0c660d3c94c7e828c99b2424543413af8d0aa1a821e655766586a921cc6d6a8b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Reflection.md": {
+    "hash": "c7b1bedef2ff469279511cbe9af774225079d923d74eb380df08095b46926c2e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/GenerationX.md": {
+    "hash": "80960301bb8383d3b11445e767363addff1f9f13d6df67266b1adf5c9623e806",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/WebDesign.md": {
+    "hash": "05fb6a923f3ac8f2b1e4b151d31f943f51b4937ec758fa6fe6dddbecc7b1a389",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Speed.md": {
+    "hash": "8af8d8e200d47683a982c21cec9eb807f9dbf93bbc209e9377f8f3718f3c9b80",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Magnification.md": {
+    "hash": "a29fe82c32815eb0128126c5cf9d63bd3d127c491ca3af6b51fbf8b847f3f659",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Decay.md": {
+    "hash": "3ff120c0e0bea82b56cddf80c1edbd0936ea38cb11824e521ff5c5fadab851e7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/InformationTheory.md": {
+    "hash": "0e7e4a27de44c7aa1a56538bb0205dbb871b00fc0c5e72852eaefbcf83dec8a7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Pleasure.md": {
+    "hash": "31374aa902eaddd8a41a0f1b124dc9003a0faebac12e6abbb770c16840a7960b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Dust.md": {
+    "hash": "ba68952cae345c786b91b0932522af67cae9261331bbcdb277121466920fd660",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Control.md": {
+    "hash": "5407791a54eaaf06d2719ba4a075334d4a4ba328cb1db30cb3e8ddb30799bb41",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Relativity.md": {
+    "hash": "528ede1407eccc423044d50a73468affe61d209d053885d4fefc5dff4d22b6dc",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/HumanNature.md": {
+    "hash": "0056aa92a84cda471706a7ec9ee561a74821a3ee326bcb28f410b2c1e98087c6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Evolution.md": {
+    "hash": "f35461c8437e91b2f852b86ebf5afbdef072a86135113a0fe24772110b6f30dd",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Acceleration.md": {
+    "hash": "ea76fa1e89ce66d627761769f19141be9ca4a40affe0fb99deee8531c1360ef5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/connections-home.md": {
+    "hash": "f179263d0e71b6c816c053ed3dfc53a1c38856d22a371a78aeb02c30743360ac",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/23Dec89.md": {
+    "hash": "4d2c7b612ef323d074c050fe4d34dd426b052fc672ff214ecdd755544594d552",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/12sep92.md": {
+    "hash": "719b09a8d8568cbc5028dd00670859ba44958bd608b3ca0c472fa94b85214909",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/001.md": {
+    "hash": "e6d5cb07ec99665c19c8327548cb943af35811883a1677b71c17598c58fc0a0b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/04jul92.md": {
+    "hash": "f1df67085df7f917e03727d6e70ba933a8cad964bab1ee108cdb11985a03c906",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/08sep88.md": {
+    "hash": "8543f1ce1fbdaddd433ce26a4485f89671840e111daf01cbe84685024f84bccf",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/5.md": {
+    "hash": "0363886a1ee604b4eb58776714045a220be9ccb3c27f358c73d6f43377146098",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4_283.md": {
+    "hash": "e3faf0bda4020f9ff84494057ee5b1e61304183d16762b9a8f506f83d1ab19ca",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/blacksquare.md": {
+    "hash": "7209c01a5223b70f25c831aef44c7dd2698c4cb7ad2765923376a5695f0af5d0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/02May90.md": {
+    "hash": "75c6356579b785040594b6ad7518c13d226ed1b1ede55723467c56c71277f1d7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/19Apr86.md": {
+    "hash": "85257ff878d5bdedd101d1ef78b4a6a7deb79189f2c39272a0f985a23c41824a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/005.md": {
+    "hash": "7c2cdf4f67c35a81c91d7a1cc0d0b8732cbdc35d4437aa5a5ea3dae183ea827c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/10mar90.md": {
+    "hash": "53c0a91e4f601cf277d0716187bbd875d23ed70df8395ba4e5a00056fc8cceb7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/war.md": {
+    "hash": "97fb688ff90f525d5a8511d7f3454c96f6ec26c4c2ac89b95b931d46d4a695f8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/00000.md": {
+    "hash": "0fb3ae816bf6c8da7bed44657a2f30991caa8d155e45089286944abe464dc977",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/repetition.md": {
+    "hash": "69c4bfd1d8c8d560f9a32d7356a10eb21fb0ff9027efa23e0fdb239bc5dcf4c8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/about-site.md": {
+    "hash": "3e7dfd2f0156ff05673db71bc3eaa3b87a6319e9e3d167d17798e76cce958cb5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/1.md": {
+    "hash": "f4992aa5df13655580d00c5574f91e2186ebbc79d2ec3c9095657230f1c83a9d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/15-272.md": {
+    "hash": "672a7f64b5147201c249b32e00b3f1beaf12d53191cf56734f4055545a92bd3f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/interhome.md": {
+    "hash": "08dfa6b5874dc8e6cd31fb0dfbc00c028b14a279bd9cc53e9be0d8afb3376321",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/004.md": {
+    "hash": "d1a101da03753c6d646bd1e078d5515527f562ef2364a086ccda005664e3e569",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/01Nov92.md": {
+    "hash": "6d1baec9a6efe76bb43388fd5194cdb29f4d629d837abd9a1442c0499edf4bdb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/51_236.md": {
+    "hash": "662b698e0b9787aecfc1e39403e88b9859804fb00d1ef43d6d22e7d2063c30b8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/reddust.md": {
+    "hash": "03656a2c093164478bb6f0fdf2deb306ef43163d4d3cde673016cf771a2e8e36",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/49_238.md": {
+    "hash": "2b75536528b5b5b63bdc13985a3b0562dc09607489d1bccb9fbe77b8fa465608",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/03dec91.md": {
+    "hash": "40fb0db65e13067ebbe7ab2b3e023962b44a66ee2e35e879bba295888b30eef6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/13dec91.md": {
+    "hash": "0836e6f8f14e5f8c65d31776a6970a7aa81bb9416cf162a34bc581edccc6594a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/howard-rheingold-virtual-community.md": {
+    "hash": "16f8536de17b5d9427800960cdafacc44247d12a677503585683eb35576f3fb4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/12-275.md": {
+    "hash": "d8477a0bb0d3ed2149151f0b16b6fae024eed632bd223d1e364f7c2b29313996",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/0.md": {
+    "hash": "02954ec3d8e1629ab905f89d9a5ebf2bc4fa04f8501309752491ff05c0fc8809",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/38_249.md": {
+    "hash": "09e04a80924ed24c3b608937d718beb8fcc98a0d5e223a032473fb7d7f57153f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/37_250.md": {
+    "hash": "824c16199a85da98201721642e488e5e2f667e265195089c86df56f82f10fcb4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/13aug86.md": {
+    "hash": "f7c81e91df389ff5237bb121a1da32403b3c245d70c00c2f379152832e672a31",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/mediabasediscussiondoc.md": {
+    "hash": "ca7cb1c93b4c35b28eb728ba3b65903459713e8a7e8b59af68833aa1e0ad861d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/idealworldfire.md": {
+    "hash": "f60b61dbfb6fc591ba762eb32ac1be5e3ff4c8936705afb5dfde47dcd8d3c0a2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/synarchy.md": {
+    "hash": "e294e733806c68eca1f84b8974609c09a6f323c0c960ff04a3fe7f8e15795223",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/000.md": {
+    "hash": "0cd1f3a78294890e5284af2f788dcdd991c7676f62ddf1c165031d6d0d6126e3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/28dApr97.md": {
+    "hash": "144222fcbb377581cd3c5d7a340fd8175140b10dfd6ce0f5acba6be2202d9b87",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/machinesoflovinggrace.md": {
+    "hash": "e736eee09c4d6b7ed4652c0f63cc64d48bfb13e15c9391f64b8f26e36f888d38",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/about-hank.md": {
+    "hash": "a367b50afd0b80bbc7d154fa4f36ea9370cc404f6005e1ac3cbada01e1641fab",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/catalogue-home.md": {
+    "hash": "14c6d16eba58927fdf2373cef355053d6f101664d71e81f34ce41bf04963214d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/41_246.md": {
+    "hash": "456210b42be451afe04e627960644ffe82f4f95a0f6d45b614ae071bc4223fe8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4.md": {
+    "hash": "4bc8ff24577f9c475c4f3c61da4caf1011317538904938f1022da22085d8cdd6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/001bb.md": {
+    "hash": "d3e8fe3e1270cd380dd0b4880548e70be223ffe51d9a813f3f01c2d836afd50c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/21aOct90.md": {
+    "hash": "d3525cc57ee6e937a963bdd1dc160c287980f33181008980e856a7670b59d078",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/3_284.md": {
+    "hash": "76fb5ab994c38d049cf63580d509de421fed38e990d9519ef116f96db4453b8b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/ontotheground.md": {
+    "hash": "68edf4b4998dde51f706ea124b554614a286f01dee81bfffffb30ab11825ba1e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/06mar87.md": {
+    "hash": "c86504ab1c55739fc47d1b2fe5deb2133744c959f1192ec6862f7e80943ea613",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/02816.md": {
+    "hash": "29faebdb47246968a1fccad68fd5de62b4840ad3346f9793c42268031b80cccf",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/001b.md": {
+    "hash": "53a6a9db825448b6aefaae0dd47c23a2eebb053ee251c902c77ae520b90d5cb8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/17_270.md": {
+    "hash": "4d0e37989a4fa145a50bb95489500ca3a6146b05327db3d5c1f0cb4add0aee0d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/18_269.md": {
+    "hash": "d6ec07ca9fc2ea1935a43953a42734ab0b6b687da046f20492cfd22a977d146e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/19Oct91.md": {
+    "hash": "c4415845f3a428c857eeb26bb0667d2ea3f39a0b46048e1f85827a2f4e0bc3ef",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/raveartimages.md": {
+    "hash": "c7ad8bee388eb5af6d0e18a14b262b179f3faf95a8ecd83c348609441ca79a94",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/33_254.md": {
+    "hash": "341eb76dc3d98ac30e7abad9681e7d290ff756c98d4e76489733bd5d42fa84e3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/vca.md": {
+    "hash": "a60e30989abc79a484a85548246637877bc225f0c94d34a6f9a3e1acff7a30c7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/definitelytime.md": {
+    "hash": "a2972dab0a892f2c93275f360679801a8683e3160ff51f90c5076e430bcc186e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/04aug91.md": {
+    "hash": "f1ee40baf923ca5dee0747bdf88e28174927979dd8b1b68c1a53c15f3ae30645",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/3A.md": {
+    "hash": "1d0f79c91e51831d5ccff5df925f1c5c4b7ffeafa0fbc94c06a5e6e940fb5821",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/16-271.md": {
+    "hash": "628ca087067e4a37ba3e3082dcf2f92c1a0edef35f2f5424546daed9a6feaff2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/techne-home.md": {
+    "hash": "6dc5cdd89bce8636c1d960bc400bebd4af9bf8fb29eb394843c44f19e710d204",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/3_lovers_823.md": {
+    "hash": "c01d05998915830d7f22eb22b0918e7533e0aec7b25e1464169b590b736b010f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/communitas-home.md": {
+    "hash": "daf0d513c29537a5510c3b24598111aa60bfb03feabc9b43817cd8444216f49b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/1837.md": {
+    "hash": "09341c569f710c8cc32f094e403aabade165e35bc4786599ace9a1ee69a470b8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/07apr90.md": {
+    "hash": "3ffd4d1a8ef41717f08a71f160b898b91ce1a1be0b6394c2f18a09f879c4b40d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/002b.md": {
+    "hash": "d9c07e63cf9212566b64d2bade1f1c697f44c34069e68eab021a612ba532b040",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/informationgarden.md": {
+    "hash": "6885c5fb7a39d7eaadf57964b03d1ee8e5c60caccb23b1f5c40c91aedf0d3bbb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/2A.md": {
+    "hash": "b08cecd3c5d8ecad00dc3f710be299cc2cddff2a63bc2f18956e52b428e0a528",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4D.md": {
+    "hash": "484ede295e48105f521f7ee20815c238397b216a1d37a351b7239b591c6c9dd0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/webweavers.md": {
+    "hash": "ed49a8ac08862599870548e92c1b6213cf8e2a5cafa18ce232bd70847ad045ac",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/10oct91.md": {
+    "hash": "713eabb43b6b01d8f5f367e87c1bf01372aa045182a10bc2c30eb7edcb7f5454",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/anima-home-f.md": {
+    "hash": "121fa748f7efd0d4746834f933ffe17d1393c2b335476bfb80ce02219ebe0003",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/sphere-home.md": {
+    "hash": "b4f077ff5b64a1bacb91261a841bf93abb2db2a5a2cc7dc2901db95106507025",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/11-276.md": {
+    "hash": "d3671777bbe47f342b81f46b50def16ae38951691f455c684a109f0d43eac18d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/progress.md": {
+    "hash": "e6dec5e26d268a73e5992b003d91a8a52cf18807f925927aa247878f850f39bf",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/27Aug93.md": {
+    "hash": "b26c54555d349da8e62129833e1eda5238cc1b24b523371cf5a3e61c644b42a0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/anima-home.md": {
+    "hash": "f973ab95e83f4a0afb793959955df5da6c68d8f2f8c859dea65d88ee69ed9e5c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/1-286.md": {
+    "hash": "ec239bb7ac98cc5f9df9305d107315afd9a65d692b9e2213321b6ddf941bf081",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/21Mar87.md": {
+    "hash": "36dbf1594ae41accaed7b0b407167b1e17a021be7b6210f9f388a08b0e829a95",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4_810.md": {
+    "hash": "c82d89ea07af58d18a20000f9887f27f7404cc22d98a84b5495e35b2396e6821",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/11oct91.md": {
+    "hash": "42398d96edf770a1aa0d86b2637785599ac84af57725dffc2495dfce8e152f4a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/0000.md": {
+    "hash": "0a37e60d58583ee79af94b6e383eebf07f01caf0521bb8641e692a693629bc0b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/grave.md": {
+    "hash": "c349d08bef17e5eceb51d465d79fadb82e93e27a930e0163e506cbbf1ea3f4fa",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/persona-home.md": {
+    "hash": "53358c1ea470c20b986dc225a27e5e25f8b8963de482c6d10bd209dd07b3178c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/innovation.md": {
+    "hash": "87d055cb429ecde00af18e3700b2d2de9b5113ffebf349403761559a559bd709",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/designweek.md": {
+    "hash": "a2c4adff856f9e3ead3c11cfdebdb9770a0b836f290423f82626ad4cc475e064",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/42_245.md": {
+    "hash": "eb3287b557b2c8eb7915106ed23321c9ef52edb18a8af6bf2d9fe4c23d5f9168",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/nexushome.md": {
+    "hash": "63682a35ebbac55d0b06661d98b961d82c24110e0a8af7d864e784100c21b9ec",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/20Apr90.md": {
+    "hash": "26704333c831e73d40ecdf3d600886caf1ca2c5ab02b01854e1806d03dbd43bd",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/00000000.md": {
+    "hash": "0787fef66bd9488f28d4273df5faec1b6f956b3b3a1f7a2bfecc53b87dd363e3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/1_813.md": {
+    "hash": "e87ffabd90627072b6fefeec9d7244b1c1ec828856362d78b6cc083cba1591b2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4A.md": {
+    "hash": "dd20d4103fa186121b65993888145850842a6891ab2cd7c3d674c39e50107404",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/34_253.md": {
+    "hash": "b391834834b3a7ef055ad4b5f82b7727486802dc0692634e4f1787fa653976ac",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/artworld-online.md": {
+    "hash": "0e34d98ca9788a4df5a0aef7b20013cb48987c64d16f9d5adf6f9099e83fbcbe",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/28Mar87.md": {
+    "hash": "2921310ea925ce1fed9817e1111e69a7acda669d8ceadab388ff723f4ddca269",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/23Aug86.md": {
+    "hash": "37d06b1479a8c982f5aa9be47e6806460e51deffa2f6768d336dea583e2c0fbb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/48_239.md": {
+    "hash": "830186bd95fe97bc42b9aaf22a198b99610a552d9f7c239a72ec60a510cd47d0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/about-oliver.md": {
+    "hash": "841049b748c2f696a15692ed8501c73428878e88238e7824a552096a34bb51ca",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/29Jun87.md": {
+    "hash": "b1220e0b7f17493c5732c20e86ee93d189423a3d4fbb50b3160605ca95e707ef",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/009b.md": {
+    "hash": "8e3412e07c9eb0f205be77f78a2e3585e8773e8df0b435274602380a9abfbb63",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/technicalimperative.md": {
+    "hash": "709dafb70df8cc99f166979bcce87e6f4fb9957389ebcb1d7af6807c8ea4f44e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/28Jun86.md": {
+    "hash": "c24a4a294f76bcdc5c59473d169e114921cfa8aaa6d7cff7452c03255ed39b4e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/13-274.md": {
+    "hash": "b92a30cbe9d3ce802d058cfd1935fc050290a8e27598d33a9251dd774118e2ea",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/00.md": {
+    "hash": "c9e5133ffcd2da1973d5bf62538c17e8a923a71fe7f66b2a70a0295290e06f08",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/50_237.md": {
+    "hash": "6752af593eea57a1b4672be8ead1cb5de948d30327b5b9f201714d1adbf4f2e8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/anima-welcome.md": {
+    "hash": "16ace192826fcf390d0b2a972947832034929c4ecaa2034b9d4d7d9e5c64ecb6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/0000000x.md": {
+    "hash": "2fbea7c10598e91df404bddedb78ec98865778031ee20a34bba388980353b434",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/about-judy.md": {
+    "hash": "246f5544e0020007a10e014370b57ca82e630c9f43d646418db937eac6ddbd53",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/copyright.md": {
+    "hash": "70d2f3aadb4432756973d77d1df91fdfd977ca380f44ec1fc983d0fdcc7052cb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/fineartgroupsfaq.md": {
+    "hash": "bff9dacb97a7e9fba5da0841b4bc29c1a05dcd4c9eadd41ba63472446d648676",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/whatsnew.md": {
+    "hash": "e48158ab029deba67cba331654c9177b538ff45d70d456837b2e8801b3ff359f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/makingart.md": {
+    "hash": "7db9f8437d6bdbe95fa2ad48068c7989d7336c5e1a1a5ae3b6e85aff271ef29c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/40_247.md": {
+    "hash": "69d9c0a51c81c0c16d6fd77d08c448e996d09096c835fa0fd59347e600f0ffa5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/009.md": {
+    "hash": "1989aa46ebf5f98ec13df75f3c1d56ad451040b2ed8fd5f0896d7ee43c6f4955",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/0010-end.md": {
+    "hash": "c9474879552439fa83f9137686a0ee776932666945cc76a9b00072b93c7c4b2d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/2_285.md": {
+    "hash": "e5db4cad71abdf7a78eedfaea7bb7fea0d33454de8bb91df8b7ccf560f646c29",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/water.md": {
+    "hash": "2cb74edc04026659bab753de470ba403f9664e67555d17597a055f1d6abd5c86",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/chiapas.md": {
+    "hash": "04b5b6b225403d1ecdc6f42c916249e3a963f700af01c33d764dba19d6fcdce9",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/36_251.md": {
+    "hash": "e117a81f7ea22e067c5e80252c34ca9ef48007f18f27e92d030b727903caf59f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/39_248.md": {
+    "hash": "b4c961ddc4d0dee2474e1a58ee8587ac664ba6d644a833e5dfc40ea93276f062",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/mouseofpleasure.md": {
+    "hash": "3241f3e68c64c56e0bb0ddfffa767ea2653c59a57d23b8c8add7c2d159b8e847",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/3_811.md": {
+    "hash": "97db5b006b61a10119661f378fbe08d39452b03dc9b3df666151719e80cc714e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4B.md": {
+    "hash": "5f2b54d5765fafd60dbf1abdb58409f6fe1605d4cf1d70a35c9894ce0307c024",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/wish.md": {
+    "hash": "49be09883adf9708e7971d13b99ae10bb0562bbeae4a48f9420e7cb2c5dc2e5f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/0000000.md": {
+    "hash": "7fb3235d216fbf8f205764f604fc17b027930df15d51ea1457bbd01ab12502f3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/12oct89.md": {
+    "hash": "160f171681909e892e7ce2003dc5cbbae8f4d96e7c149948c85924c0b3ad3f13",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/47_240.md": {
+    "hash": "0bbee60db91a0ed05d3319f4e3beafdb1ceaf6949712f31d2463c99aa90f5fe9",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/008.md": {
+    "hash": "43de2b591ac13ce13c75080707600034f9114603cff86c3b58791325260530ed",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/spectrum-home.md": {
+    "hash": "456637340d1cafce13ac6b746e76a9340dffa359730b7bf2a4cc8844b39fb328",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/001a.md": {
+    "hash": "11f863ba12519d6459f77f91a06f122382ae3d1c3cc52e66f59d913d80b56ff3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/4C.md": {
+    "hash": "55aa1acafa713e8b2309f4239e8b255e05d0db93a3c62671b08de293611401a2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/02Apr90.md": {
+    "hash": "310c6f35d7ce65d28f995a14597c0f9da5134f6dc81c60d3587204126c08bb6f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/system-help.md": {
+    "hash": "b531563fd3974dfd7e6c77aa57036f324005944469ed80b957e6b37d1555c00e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/artworld-home.md": {
+    "hash": "3be00f2c8cf5006dc5d594672b185d32bfbf67978e67ba538b625026947a574d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/28Apr97.md": {
+    "hash": "091fb43933419a934d6f6ccdb759cb53deb7c32b9160cd6cfde24fa93603c95c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/nodemap.md": {
+    "hash": "3ac5dcbe5fe1aa6242208726712307f076b1bd06a12ae5cf892b3025790ab24d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/netwrk.md": {
+    "hash": "a0878934a53c3c459455e5911f45bddf70aa12deed177ab8589348905f90a04b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/14-273.md": {
+    "hash": "6845e2b33ffb2cce578766a084cdde8a20709d697f26a486774845d1d8c3ce10",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/cvws.md": {
+    "hash": "9c73d6301b6ee5d345b2c0666ae672403824621082eef41c0ebe6aedbe67a698",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/iamdreaming.md": {
+    "hash": "9d3bcff1bf585e9ced3a1ebabc9d5d2019efd7f4c89e9ce4e4a206b58dee191c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/00000000x.md": {
+    "hash": "373571f39c3fc37f7daf703af9e9befb30866e93dfadad8a07a95e049c93f740",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/23May91.md": {
+    "hash": "30f630c80e774a48c734d04db27b30e569d9f6626f08900d7370e4625b566a58",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/virtuality-home.md": {
+    "hash": "55ce574c609090cd43b3f4453b48371cdf8a5f6ad409670b7ccf1c6f25d2054f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/one.md": {
+    "hash": "43df062b05a6223dfaa75bd0e93b847af5fea663c52a41eb8f0a16a75f162fff",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/18May97.md": {
+    "hash": "fbe7b5188e49bfeb491d37a9f218fccba09792de6c9c7f646ee8204dbcefa50b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/syntacticaltools.md": {
+    "hash": "6fd7d1359e86ca830f354a5d206861e2d04e686f6b47512699e423447ed9d396",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/bc-consortium.md": {
+    "hash": "582f39c6e8e369b9c602c292d982d754355d148928bff9c71f8e8c18ad5ccc20",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/05nov87.md": {
+    "hash": "65a6d0f759935bbdc45430ea614b0f9c5e1c479a2e24d9215f591126eb33c4c0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/11aoct91.md": {
+    "hash": "c711d08fd09827d0dad2148aefdc6d4617f53d9e8af6bdbc4a5b60d33c1ec32e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/wf-spring94.md": {
+    "hash": "eaf96453d68f32867bd5f320563c43a5c533a0905f69fd18c400dcd6254c1c55",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/27Apr95.md": {
+    "hash": "44ce6fdc3e5cfb7f7c708aad61df3a8c45b4d97ddf449b993d3352630c9e0078",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/007.md": {
+    "hash": "d4cfd95411560ff70dbb126cea9af79e5dc45e3c25895dcccbde14b65923d8ce",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/27Mar87.md": {
+    "hash": "c482b4bf790d193d7e67c7ba54c31d2b3ae110d7e3aab4f69b28eed400432a0f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/1-813.md": {
+    "hash": "3751bf2b5bb04993d3ecdb6ae817ff10abd3d56950296b859ac16e890ca2ab27",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/16aug86.md": {
+    "hash": "fb12be91a963c8e691bb43a7d527504ac8419bcacd9c80e9191fd276f2aa49d6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/undernet.md": {
+    "hash": "fa36a990ce3f9c9befc58313c0dafda0d85d0750c40766bcb85c5207c311c5fe",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/08jun91.md": {
+    "hash": "e0562bd32c02ba2506fbba6e2e2b7b0ff1a2168f2568fe73109a8d9661a47879",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/10-277.md": {
+    "hash": "2600db0a3fe2b167114cfe671023a03eab7836d5eee4e1f79bb0f463e4c06cda",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/001aa.md": {
+    "hash": "b53d0bf674cffd6b21d6dee3ca84adc57a23a846d37af444c2cba4fd51d9f37d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/000000.md": {
+    "hash": "0eef24ae497182d7cbdb34fb88f3fb6894a64f2e4589d15698aa76899ca57ee9",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/28aApr97.md": {
+    "hash": "80843e5d650398f4bd98cb883bcb65800748a9f038070f05a7ac1ab435426b85",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/08nov91.md": {
+    "hash": "5346c16cb77a561e5fa18057b3d37e690f6819d4f5e034058fc4d0a805f827ce",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/hflahome.md": {
+    "hash": "353dfd51f27e87dd0ecb3aaae2704672a780e286522b0e798bf80d49afbc1cb4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/cybercube.md": {
+    "hash": "4af79d749c78d4c447c67d07f27709cd3bc5c018019c7eb08bbb402b2ed0b4d2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/29aJun87.md": {
+    "hash": "d0a0346e6c1fe70469065b80a5a34576c527d08011f06c0b13d5092d2a102c9c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/35_252.md": {
+    "hash": "e7e28e0ca093ab83bb0422f045f3afef5f175d0008b81599a08e3fd1d7d7508c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/yeshello-1.md": {
+    "hash": "34405e0659950f46e62f539f2fef1193a8389b20c64dda25c80490ba7fe89e6f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/003.md": {
+    "hash": "135e85d26fa571ec032a27af7888d410d3809147bf777b8dbc636d1dc9011e88",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/infomy.md": {
+    "hash": "998617ea077438c5efc8cdbb01bfb4de5391134cd93375d093dbfca755a8cee8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/bio-virilio.md": {
+    "hash": "a978468084f6de93d2bd2716b3ea16fe7a86fa332cee3ed0add868e32344c804",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/1_286.md": {
+    "hash": "910c41619d17e921edb85eca96954ac288594de5ee9add4800dfbdcccb969818",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/wf-jan94.md": {
+    "hash": "381ca6768a13f3701c5a0b58b6c48709d1c7130f4af3aece0195f949d6f0b322",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/limit.md": {
+    "hash": "582369f7a63e503bc7af6fc389f023b18b5faa5f8592fd5a0fe3d9817908dc19",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/43_244.md": {
+    "hash": "2cd6e57aaa1d03bd25d8bf4fe7866675aa7e320a72cc083d7020759adf569d8a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/screamandshout.md": {
+    "hash": "45afa8c13a3e716d9210e2bad0a12a7779d8e4a385f91d595b3fc58203547530",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/19_268.md": {
+    "hash": "57fcb115ff16158fdb1fffa21464cb0a4b73e3e75de093f8af8d5e1bb8491e25",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/findex.md": {
+    "hash": "662a6614bf21fc812e0bb4eaeb0107b5d087dfa411ec7441b54cc6aeb9a921f6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/europrobe.md": {
+    "hash": "4a52cbeeb023579dc04413481756c422886b84470a7f8e26200e4f0f0ed691a9",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/32_255.md": {
+    "hash": "82ce2b9c28084f024eb399fb3fbf45a75f899699138c240e675d6001d18dad89",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/2_812.md": {
+    "hash": "2ea830ddb21c8d81ea958a305c01878ba75b31c389e46d920b7803d989a987a5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/wrong.md": {
+    "hash": "08d222769604ad98bc29e2de03a56033c6d8863c4fbc7f1a5df74003af11e8fc",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/002.md": {
+    "hash": "9bce1d3911effa9ea840c2526c163011ccf0952c183b4a3895e18344cef6c0b2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/anima-index.md": {
+    "hash": "69bff66c70c4875752c649ab50fde8a20fc4902e773b2db29fc979cc851d53a6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/21Oct90.md": {
+    "hash": "2c878c93fc693a5384f6616ebbc6acd3a2a66c90bdf2f2e86dc3b3a75ccf5e81",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/splitbrain.md": {
+    "hash": "57ee93319dd25fea002bd80b63c268a6cb6224a611cd5ffa802e6865e5b5c0ea",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/44_243.md": {
+    "hash": "c58331d14b336e3b97ff4081979e08921e404cfc97a820e93cf080f054e5d46b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/panicbodies.md": {
+    "hash": "3d8267b24e0d8b42731c7aee3ecc55503bcc3cd5b91ba97bc8d2a49b1b3f9dfb",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/atlas-home.md": {
+    "hash": "c65ab4c54e3ceede00e9d65c9b251a11e88dfb0d27e2f2310faafe15c23c5bab",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/14apr97.md": {
+    "hash": "2f1f6bcb6127885f094c847d5f66e0eb15b89fd802d1911492ab031a1c70cbbf",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/connectionists.md": {
+    "hash": "e8729d59b6b536fdad7ac27f7d9ce8a553a00ea25a6512b1313d10163ee1ec7b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/006.md": {
+    "hash": "e53eb1bbb38b8e75fe2312653915cbca84b3f787b0a8e3c178e60b2f0feca904",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/17-270.md": {
+    "hash": "c3e47b261797c817b734271321d1700106d204bb597839c9d342a6c1e5e087c5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/tribe-postmoderntime.md": {
+    "hash": "a59dc6d0e4b9788488a9b9d44b877a240761d2dda2c0024eef32c8a1d66c6c08",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/fantasticutopiansex.md": {
+    "hash": "413d635c27341329538a8eddd74f24837e71745342da4529734aa865e55bf3c8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/sources/2.md": {
+    "hash": "5bd50cef2746344dbfad9bc03dcdfbea3c6a69fe2d5a03af10f2f107f32dc3a8",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/StephenHawking.md": {
+    "hash": "3427525a95891237023a89dd1087e6f71d67e31ff067d62aaeb1d47c8e150428",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/MaxErnst.md": {
+    "hash": "39155225246abe7b335991320fe080311a7b096b92e1773db4a64fd528b37428",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/WestonTriemstra.md": {
+    "hash": "9b58d62b610d8661a6396c33b0e3c43f4640328a0ff31fabf46d29241a33a0d0",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/ArthurKroker.md": {
+    "hash": "174fcc07b6be45ba4005a1acea5d8589fef53914752697c0aaf70343517a108f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/HankBull.md": {
+    "hash": "a44471bee0a1ef93ff88a5c96eacd5b2bed35ed05e52c050c36ea050885a9002",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/AnthonyWilden.md": {
+    "hash": "df1657469394c4e3cebe983fc103cd1d62947698b2739b290d2b00a7aa8a83c4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/SunsetBoulevard.md": {
+    "hash": "df7fb9645be3a53a67b52ea880c9a6f04a09c59c971bb0ce4145db840573f658",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/AndreBreton.md": {
+    "hash": "9ef2cb3de6363624cfca44fee9872ab4af8cf3a6dd212d4857bf70c2ed9be161",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Macworld.md": {
+    "hash": "60af261cf81e3c44282751b5d3cc1b1193d5883feb52201555e05549fb97817a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Ctheory.md": {
+    "hash": "b5145fa7640e329321d21ae5773189cde034990ce9cbd619b190ba1e1d522c4a",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Gujerati.md": {
+    "hash": "76e735e946cd0eb42c7e26c9a915d0f2f9034ceedb0266ddf2916a373e3a060e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/PaulHeckel.md": {
+    "hash": "4779d18f4acacee00e558d2c7a7e2fdcda1f69b80690c52c99db72100f5364e4",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/GregoryBateson.md": {
+    "hash": "1839f677b065188e136600027555a1d62018be6db5260a4ad719174f1a17f2c2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/ANIMA.md": {
+    "hash": "1170ce543d1abe90a060e2e5ef70e68219e7781003a3a406f1fdb41180056390",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JamesUrsher.md": {
+    "hash": "d2439e8f4fb5f39af3198143cc075159ba88f2675a057dc87d011ee3f07668c3",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/VancouverSun.md": {
+    "hash": "bf6f5f02de04dd5046a13c08831ab3bddee5e5cc243b322f5f92bedc8adc2f7c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/ChickRice.md": {
+    "hash": "f305885a8a6bd97f26af70ee82e906b3cb0feebb7fca8ac3504ca903b3f70946",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/BenjaminWatson.md": {
+    "hash": "9d5795dc7a4934aa8e2ff9756e19b4b59bf0d492b726d21445a576f743d71d72",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/CharlesNeedham.md": {
+    "hash": "58eea4c3cf5a5bf6b741cd08feba95929aef05ce5f4e25d46e096f0a81be86f7",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Ismaili.md": {
+    "hash": "fd0b15480a04d3bb50b09902e09da5396f9324b61835d12e6cb6a766e0659fb2",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JeffBerryman.md": {
+    "hash": "e1cc45c698462e1ea82b63c5fc8ed32d58bf176f5f627a06f5bd2e53162ebb18",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/TsaoHsuehChin.md": {
+    "hash": "626fa0b4bb7b39035f29b487a77d2291e48ca94b2548cabbbf101d02f8222a45",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/VancouverCyberspaceAssociation.md": {
+    "hash": "1655a4d5d0bb15a26293aab3d1f90aa35b530cee6724a7c9295fa500a6986554",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/WebWeavers.md": {
+    "hash": "38490adae0ad263190d4edbf56bc03a399b38d1dba620acb622d29772b8fc38e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JimClarage.md": {
+    "hash": "f2d74ec65641ec5f52df698a1961eefdd5f26f267aed2ffb329206902beb7629",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/ArtWorld.md": {
+    "hash": "ccdcf24780a9c6ad369eb27e53cf6a280f0cde5a302b3ac895201bc614580fb5",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/WalterBenjamin.md": {
+    "hash": "d81ff212c55e67f648bb6d4086e7a00f1d015d3f43e28e39410c7068786cc87b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/ATLAS.md": {
+    "hash": "ce2c067208b25e9563f17e725d7a31a876750a903fc14527fbdeb1badc77da0f",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/AldousHuxley.md": {
+    "hash": "20798719ef78a0c9917b4fe7fbbb46ebd86638d8448ad1ba654ef5d286408b95",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/KateCraig.md": {
+    "hash": "5edfdb079951e326d712dfb581201ad765809323172cf8549dc5a001f83ca602",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/PaulVirilio.md": {
+    "hash": "52991716f059fd62cf21552d8a77c776a6082a2841d87f8e52cdad65e57f033e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/MarvinMinsky.md": {
+    "hash": "e5bf3d09efcbfaac65bd0e84fba6423cbb3fdc3dd43b25b4e5c92e152ac5ac5c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/PaulineOliveros.md": {
+    "hash": "a0a5003fd30080d86894e1446e0197abb5d9a1ceb5b4aa44cee4fdfbd077b662",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/MarkTribe.md": {
+    "hash": "fee9d9b8d3c7bab78882cedf4192ea7e72f986c02e589ae6a826896527ee148d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JohnLightfoot.md": {
+    "hash": "92a18688c55475527197edd38af48f1b2fcbb21ce5eb69b327f91bd7ed82d930",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/ArthurKoestler.md": {
+    "hash": "409a4c9dddc4e0c07a459feacfad4238a8d0b694608deaa76a935955a4a58380",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/DigitalEarth.md": {
+    "hash": "7e62576c9d182c33664f6a5beaa1d0a4c8cd04ad0addeeff1bbf3186663db1fd",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/AnnaCouey.md": {
+    "hash": "e9179369e8e6e5b99437dc1c8a8cf36dad55ca1e7333221f08a243b621fb7da1",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JesusChrist.md": {
+    "hash": "ea6511010fd4084a8afbd597e31c0abce62aa18bc84b16d9d6ff7674c685a693",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/WesternFront.md": {
+    "hash": "35030c2ec6fb68dc13b938f4d08104d5ef5ac32acd83af09d715b317bbd3e807",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JamesGlick.md": {
+    "hash": "42af9152e6d405c51a288234071ec642cd715580b82fec6f1b1894dadb951aea",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/AlfEdgar.md": {
+    "hash": "32bf79010749197f60f5a581b66dd1d0546d116e73cbf3abcbd2c1e798c80c41",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/KarlMarx.md": {
+    "hash": "5c64a76879fe476b6e69284f7b98023a5166635de36ee3b0f687641ecff7b44d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/EricMetcalfe.md": {
+    "hash": "6502b390f80b3c17883f0195a537dfa6e5df9e7ba6160ee8340014005c708285",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/NorbertWiener.md": {
+    "hash": "78315ab7ceb0e74fbf30b48d9da60c587277851eee084125e4d316365a618a7e",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/OliverHockenhull.md": {
+    "hash": "a83c2bc0718ccdde56390565a8fdd0a6394159e3d7aaa9cbd3991708525188e1",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/HowardRheingold.md": {
+    "hash": "941270d5e84b851c4ed179d87aa9d93b5d228487f941bf724afb20f4a6c31f85",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/JudyMalloy.md": {
+    "hash": "4369b75497f574a50be2bdeb0d4ea8f6ad8ed8a076816392926099fcb9f4d772",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/AlbertEinstein.md": {
+    "hash": "2bb22e0d939569704b337b6b3037035b2632e103f969bf04c5aeeb07961dae3d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/KasimirMalevich.md": {
+    "hash": "a08c8bdda00e4192a2a79c50e69e4673ca1042792fb5307dcba178b5e8500131",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/HenryFord.md": {
+    "hash": "7e4e44e037f71d92e9caba0d03df3d438f15f30e04598953397bb18c1622ee85",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/RichardBrautigan.md": {
+    "hash": "4d5319c4fd1984387c7055c432b9c3b0abf8782eff33d49ad1b3c4b1f572cb13",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/DerekDowden.md": {
+    "hash": "399c389ae5ba25c1335958cf0ae3f9f28bcb10eaad6d2d45d03682db3712e14b",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Sting.md": {
+    "hash": "d3a25fa004ffe2163c40726e69f682c875edb6535a512e9d3509306df7c1f1f6",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Digital Earth.md": {
+    "hash": "1c12d0abbd3d33853d950bf192fbb17bae68c75826bff5e6becc93b9e34763de",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Generation X.md": {
+    "hash": "80960301bb8383d3b11445e767363addff1f9f13d6df67266b1adf5c9623e806",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Actual Reality.md": {
+    "hash": "a5e9cd2df5ad7208677bcede93b8df41ee36e306f3d3e1e32ed7edd6a893f51c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/concepts/Web Design.md": {
+    "hash": "05fb6a923f3ac8f2b1e4b151d31f943f51b4937ec758fa6fe6dddbecc7b1a389",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Vancouver Sun.md": {
+    "hash": "bf6f5f02de04dd5046a13c08831ab3bddee5e5cc243b322f5f92bedc8adc2f7c",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Digital Earth.md": {
+    "hash": "7e62576c9d182c33664f6a5beaa1d0a4c8cd04ad0addeeff1bbf3186663db1fd",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Albert Einstein.md": {
+    "hash": "2bb22e0d939569704b337b6b3037035b2632e103f969bf04c5aeeb07961dae3d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/NEXUS.md": {
+    "hash": "653b782c309e22185071b8554c1f8ff304dd7ce800d02503bc94b2f753bf0390",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Jesus Christ.md": {
+    "hash": "ea6511010fd4084a8afbd597e31c0abce62aa18bc84b16d9d6ff7674c685a693",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Stephen Hawking.md": {
+    "hash": "3427525a95891237023a89dd1087e6f71d67e31ff067d62aaeb1d47c8e150428",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Sunset Boulevard.md": {
+    "hash": "df7fb9645be3a53a67b52ea880c9a6f04a09c59c971bb0ce4145db840573f658",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Henry Ford.md": {
+    "hash": "7e4e44e037f71d92e9caba0d03df3d438f15f30e04598953397bb18c1622ee85",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Karl Marx.md": {
+    "hash": "5c64a76879fe476b6e69284f7b98023a5166635de36ee3b0f687641ecff7b44d",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Andre Breton.md": {
+    "hash": "9ef2cb3de6363624cfca44fee9872ab4af8cf3a6dd212d4857bf70c2ed9be161",
+    "edges": []
+  },
+  "/Users/nick/GitHub/ANIMA_project_all/llm-wiki-agent/wiki/entities/Max Ernst.md": {
+    "hash": "39155225246abe7b335991320fe080311a7b096b92e1773db4a64fd528b37428",
+    "edges": []
+  }
+}
